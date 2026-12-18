@@ -3,7 +3,7 @@
 
 package:
   name: r-wcorr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 62edf39d864093ba6271dc08804e485122b24c20f643cc6f3f19207c020f4549
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
